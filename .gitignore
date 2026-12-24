@@ -1,0 +1,13 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Local exports & company-specific materials (never commit)
+*.pdf
+*.tmp
+*.log
+node_modules/

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 186" width="900" height="186" role="img" aria-label="QueueLess interface color palette: Slate Navy #0F1F2E, Primary Teal #0F766E, Soft Mint #CCFBF1, Surface #F6F8F9, Alert Amber #FEF3C7">
+  <rect x="0.5" y="0.5" width="899" height="185" rx="12" fill="#FFFFFF" stroke="#DFE5E8" stroke-width="1"/>
+  <text x="28" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600" letter-spacing="1.6" fill="#52616B">QUEUELESS — SAMPLED UI COLOR PALETTE</text>
+
+  <!-- Navy -->
+  <rect x="28" y="50" width="160" height="72" rx="8" fill="#0F1F2E"/>
+  <text x="28" y="144" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#0F1F2E">Slate Navy</text>
+  <text x="28" y="163" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#0F766E">#0F1F2E</text>
+
+  <!-- Teal -->
+  <rect x="200" y="50" width="160" height="72" rx="8" fill="#0F766E"/>
+  <text x="200" y="144" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#0F1F2E">Primary Teal</text>
+  <text x="200" y="163" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#0F766E">#0F766E</text>
+
+  <!-- Soft Mint -->
+  <rect x="372" y="50" width="160" height="72" rx="8" fill="#CCFBF1" stroke="#A7E8DC" stroke-width="1"/>
+  <text x="372" y="144" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#0F1F2E">Soft Mint</text>
+  <text x="372" y="163" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#0F766E">#CCFBF1</text>
+
+  <!-- Canvas -->
+  <rect x="544" y="50" width="160" height="72" rx="8" fill="#F6F8F9" stroke="#DCE3E8" stroke-width="1"/>
+  <text x="544" y="144" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#0F1F2E">Cool Surface</text>
+  <text x="544" y="163" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#0F766E">#F6F8F9</text>
+
+  <!-- Alert Amber -->
+  <rect x="716" y="50" width="156" height="72" rx="8" fill="#FEF3C7" stroke="#F0DC9A" stroke-width="1"/>
+  <text x="716" y="144" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#0F1F2E">Alert Amber</text>
+  <text x="716" y="163" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#0F766E">#FEF3C7</text>
+</svg>
