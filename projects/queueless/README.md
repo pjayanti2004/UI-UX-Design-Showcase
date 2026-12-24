@@ -26,7 +26,7 @@ QueueLess explores how a calm, legible digital token interface can give **both s
 ## Patient Booking Journey
 
 ```text
-Homepage  →  Step 1: Choose Doctor  →  Step 2: Pick Time Slot  →  Step 3: Confirm Token  →  Live Queue Tracking
+Homepage → Choose Doctor → Pick Time Slot → Confirm Token → Live Queue
 ```
 
 ---

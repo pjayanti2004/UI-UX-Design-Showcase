@@ -34,9 +34,8 @@ Design a calm, trustworthy, and easy-to-navigate online storefront for a 3D-prin
 ## User Journey
 
 ```text
-Homepage  →  Shop / Category  →  Product Details  →  Add to Cart Feedback  →  Cart  →  Checkout
-                                                                                ↘
-                                                                       About & Contact / WhatsApp
+Homepage → Shop / Category → Product Details → Cart → Checkout
+                                                 ↘ About & Contact / WhatsApp
 ```
 
 ---
